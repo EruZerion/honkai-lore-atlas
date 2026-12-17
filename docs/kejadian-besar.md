@@ -25,3 +25,5 @@ Ringkasan timeline kejadian utama yang mengubah dunia, siapa yang terlibat, dan 
 - [ ] Tidak ada informasi hoax atau spekulasi tanpa tanda
 
 > Referensi: chapter resmi Honkai Impact 3rd, manga spin-off, dan anime adaptation.
+
+| Erupsi Hexanime | Pertempuran Sirin vs Herrscher of the Void | Sirin, Welt Yang | Event |

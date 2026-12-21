@@ -39,6 +39,12 @@ Lore Honkai Impact 3rd itu panjang dan berlapis. Repo ini jadi peta sederhana: k
 | 2nd Eruption | Sirin vs Schicksal | Kiana, Otto   | Chapter 9     |
 ```
 
+## 📸 Preview
+
+![Preview Honkai Lore Atlas](docs/preview-honkai-lore-atlas.png)
+
+<sub>Ringkasan visual dari README.</sub>
+
 ## Roadmap
 
 - [ ] Susun format entri (kejadian, waktu, tokoh, sumber)

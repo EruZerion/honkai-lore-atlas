@@ -1,0 +1,6 @@
+{
+  "title": "docs: tambah catatan relasi karakter",
+  "head": "docs/tambah-catatan-relasi-karakter",
+  "base": "main",
+  "body": "Menambah catatan relasi karakter dengan tabel hubungan JSON dan checklist."
+}

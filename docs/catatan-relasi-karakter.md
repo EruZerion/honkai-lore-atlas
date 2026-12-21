@@ -20,3 +20,4 @@ Atlas lore mencatat hubungan antar karakter: sekutu, musuh, atau komplikasi. Set
     {"target": "Fu Hua", "jenis": "sekutu", "sumber": "lore utama"}
   ]
 }
+```

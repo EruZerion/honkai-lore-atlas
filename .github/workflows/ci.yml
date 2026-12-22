@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/**"
+      - "scripts/**"
+      - "tests/**"
+      - ".github/workflows/ci.yml"
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Test & validasi lore
+    runs-on: instabox-medium
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Siapkan Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Info lingkungan
+        run: |
+          python --version
+          uname -a
+
+      - name: Unit test
+        run: python -m unittest discover tests -v
+
+      - name: Validasi markdown
+        run: python scripts/lore_search.py --validate
+
+      - name: Smoke test pencarian
+        run: |
+          python scripts/lore_search.py "stigmata" -k 3
+          python scripts/lore_search.py "hubungan antar karakter" -k 3
